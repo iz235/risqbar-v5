@@ -182,6 +182,4 @@ Le fichier `.rds` doit contenir un data.frame avec **au minimum** ces colonnes :
 
 ```
 Massar I., Debelka A.-E., Katsahian S., Lazzati A.
-« Qui sont les patients à haut risque en chirurgie bariatrique en France ? »
-Communication orale — Congrès ÉMOIS 2027, Dunkerque, 2 avril 2027.
 ```
