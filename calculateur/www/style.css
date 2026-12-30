@@ -1,0 +1,175 @@
+/* RisqBar v5 — Feuille de style médicale */
+
+body {
+  background-color: #F8F9FA;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #2C3E50;
+}
+
+/* En-tête */
+.header-band {
+  background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%);
+  padding: 18px 30px;
+  margin-bottom: 24px;
+  border-bottom: 3px solid #2980B9;
+}
+
+.header-inner { max-width: 1100px; margin: 0 auto; }
+
+.app-title {
+  color: #FFFFFF;
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+  letter-spacing: 1px;
+}
+
+.app-subtitle {
+  color: #BDC3C7;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Panneaux */
+.panel-left {
+  background: #FFFFFF;
+  border: 1px solid #DEE2E6;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.panel-right {
+  background: #FFFFFF;
+  border: 1px solid #DEE2E6;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.section-title {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #7F8C8D;
+  margin: 16px 0 10px 0;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #EAECEE;
+}
+
+/* Bouton calculer */
+.btn-calculate {
+  background: linear-gradient(135deg, #2980B9, #2471A3);
+  color: white !important;
+  font-weight: 700;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  letter-spacing: 0.5px;
+  margin-top: 8px;
+}
+
+.btn-calculate:hover {
+  background: linear-gradient(135deg, #1F618D, #1A5276);
+  box-shadow: 0 3px 8px rgba(41,128,185,0.4);
+}
+
+/* Boite résultat */
+.result-box {
+  text-align: center;
+  padding: 20px 16px 16px;
+  border-radius: 8px;
+  background: #FDFEFE;
+  border: 1px solid #E8ECF0;
+  margin-bottom: 20px;
+}
+
+.result-pct {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.result-label {
+  font-size: 14px;
+  color: #7F8C8D;
+  margin-bottom: 14px;
+}
+
+/* Barre de progression */
+.progress-container { margin: 12px 0; }
+
+.progress-bar-bg {
+  height: 14px;
+  background: #EAECEE;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 7px;
+  transition: width 0.4s ease;
+  min-width: 2%;
+}
+
+/* Badge groupe */
+.group-badge {
+  display: inline-block;
+  padding: 8px 24px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 14px 0 10px 0;
+}
+
+.group-msg {
+  font-size: 13px;
+  color: #566573;
+  margin: 8px 0 0 0;
+  line-height: 1.5;
+}
+
+/* Disclaimer et référence */
+.disclaimer {
+  font-size: 11px;
+  color: #7F8C8D;
+  background: #F8F9FA;
+  border: 1px solid #EAECEE;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-top: 16px;
+  line-height: 1.6;
+}
+
+.reference {
+  font-size: 11px;
+  color: #95A5A6;
+  margin-top: 10px;
+  text-align: right;
+}
+
+.reference a {
+  color: #2980B9;
+  text-decoration: none;
+}
+
+/* Inputs */
+.form-control {
+  border: 1px solid #D5D8DC;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.form-group { margin-bottom: 10px; }
+
+label { font-size: 13px; font-weight: 500; color: #2C3E50; }
+
+hr {
+  border-top: 1px solid #EAECEE;
+  margin: 14px 0;
+}
