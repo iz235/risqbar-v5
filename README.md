@@ -1,11 +1,4 @@
-# RisqBar v5 — Score de risque préopératoire en chirurgie bariatrique
-
-**Score préopératoire de Clavien-Dindo ≥ 3b à 90 jours**  
-Développé à partir de la base nationale PMSI (France)
-
-**Auteurs** : Massar I., Debelka A.-E., Katsahian S., Lazzati A.  
-**Institution** : INRIA HEKA, PariSanté Campus / Hôpital Avicenne AP-HP  
-**Communication** : ÉMOIS 2027, Dunkerque — session E3-6, 2 avril 2027
+# RisqBar v5 
 
 ---
 
