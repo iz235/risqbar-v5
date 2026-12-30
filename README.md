@@ -4,7 +4,7 @@
 
 ## Guide rapide — étape par étape
 
-> Ce guide est destiné à un utilisateur ayant R installé. Chaque étape est indépendante et prend quelques minutes.
+> Ce guide necessite R installé. Chaque étape est indépendante et prend quelques minutes.
 
 ---
 
